@@ -22,7 +22,7 @@ spec:
 
       containers:
         - name: yelp-camp-container
-          image: oohaputtam/camp-repo:tag
+          image: oohaputtam/camp-repo:app
           ports:
             - containerPort: 3000
 
